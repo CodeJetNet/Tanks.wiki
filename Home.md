@@ -7,5 +7,14 @@ This is a basic game project based on previous experience with other "artillery"
 # Minimal Viable Product
 The first step is to get familiar with the Godot game development environment in 2D, placing objects and assigning code to them. 
 
+The game space should load
+Tanks should be visible
+changing the shot variables should reflect in the position of the tank gun
+the value of the shot variables should be listed
+A projectile should fire when the player prompts it to happen
+if a projectile hits the player or enemy, the appropriate win/lose text should show
+take away player controls on win/lose
+option to reset game after win/lose
+
 # Final Product
 Should include basic UI to start game with splash screen, basic AI for opponent to fire back, and a wind value that changes from game-to-game so that the player can't learn the exacgt inputs and always win. 
