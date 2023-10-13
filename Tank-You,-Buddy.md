@@ -17,4 +17,4 @@ The first step is to get familiar with the Godot game development environment in
 * option to reset game after win/lose
 
 # Final Product
-Should include basic UI to start game with splash screen, basic AI for opponent to fire back, and a wind value that changes from game-to-game so that the player can't learn the exacgt inputs and always win. 
+Should include basic UI to start game with splash screen, basic AI for opponent to fire back, and a wind value that changes from game-to-game so that the player can't learn the exact inputs and always win. 
